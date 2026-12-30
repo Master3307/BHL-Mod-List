@@ -43,6 +43,8 @@
 
 Made one? [Tell us about it](https://github.com/Master3307/BHL-Mod-List/issues/new?template=02-add-a-mod.yml). The [modding guide](https://bhl-modding-guide.master3307.org) shows how to make and publish one.
 
+Missing one? [Request a mod](https://github.com/Master3307/BHL-Mod-List/issues/new?template=03-request-a-mod.yml).
+
 Before a mod or a new version goes on the list, its code is read and tried out. The list keeps the fingerprint of exactly that file, and the mod manager installs no other. This finds a lot and not everything, so still only use mods from people you trust.
 
 <details>
