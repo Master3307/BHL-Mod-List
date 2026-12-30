@@ -5,10 +5,10 @@
       "name": "Armor Colors",
       "author": "MrKoby07",
       "description": "Dye the armor you wear. Two arrows beside your character in the inventory change the color.",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "link": "https://github.com/Master3307/BHL-Armor-Colors",
-      "download": "https://github.com/Master3307/BHL-Armor-Colors/releases/download/v1.0.0/BHLArmorColors.dll",
-      "sha256": "73c116478368c09670994331886c841dae624f4678eacc39e325e4591f94f513",
+      "download": "https://github.com/Master3307/BHL-Armor-Colors/releases/download/v1.0.2/BHLArmorColors.dll",
+      "sha256": "ad703fdbdddc602b89d22a31621d29d1eec8b41287edc3c5f2f9853cefe47d66",
       "icon": "icons/BHL-Armor-Colors.png",
       "picture": "pictures/BHL-Armor-Colors.jpg",
       "needs": [
@@ -106,10 +106,10 @@
       "name": "Item Spawner",
       "author": "MrKoby07",
       "description": "A grid with every item in the game. Click one and it is in your inventory.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "link": "https://github.com/Master3307/BHL-Item-Spawner",
-      "download": "https://github.com/Master3307/BHL-Item-Spawner/releases/download/v1.0.0/BHLItemSpawner.dll",
-      "sha256": "41a40df4936eb7b78dfe1b4ce1e64096918882b228965b354635635808e94a75",
+      "download": "https://github.com/Master3307/BHL-Item-Spawner/releases/download/v1.0.1/BHLItemSpawner.dll",
+      "sha256": "33e194445777347808f13528fb94eae8101e41838bcb3cf3c824329e6adf3a1a",
       "icon": "icons/BHL-Item-Spawner.png",
       "picture": "pictures/BHL-Item-Spawner.jpg",
       "needs": [
@@ -124,10 +124,10 @@
       "name": "Library",
       "author": "MrKoby07",
       "description": "The shared engine for mods. They add and change things through it, so they don't get in each other's way. It does nothing by itself.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "link": "https://github.com/Master3307/BHL-Library",
-      "download": "https://github.com/Master3307/BHL-Library/releases/download/v1.0.0/BHLLibrary.dll",
-      "sha256": "0b0bdbddc78f80e553d6fd94119f4afc5d08487fbee535f2c20e077587c5e743",
+      "download": "https://github.com/Master3307/BHL-Library/releases/download/v1.1.0/BHLLibrary.dll",
+      "sha256": "afe6f3887dde5d2299022d4bfbd861a71409035117f600fedc4aa54f187b5334",
       "icon": "icons/BHL-Library.png"
     },
     {
@@ -135,10 +135,10 @@
       "name": "Mod Manager",
       "author": "MrKoby07",
       "description": "Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "link": "https://github.com/Master3307/BHL-Mod-Manager",
-      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.0.0/BHLModManager.dll",
-      "sha256": "58d5301958aef1e4ec6d52c5987e42296174de4e3b1ee725a41feacfa82a20bf",
+      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.1.0/BHLModManager.dll",
+      "sha256": "8fceff31abd746eb3f1668c7ed0cd718ae05abf0e7eb8b2d74ba8fb7e2ed2dec",
       "icon": "icons/BHL-Mod-Manager.png",
       "picture": "pictures/BHL-Mod-Manager.jpg"
     },
@@ -165,10 +165,10 @@
       "name": "Pause Menu",
       "author": "MrKoby07",
       "description": "Adds the game's options and your mod settings to the pause menu, so you don't have to go back to the map for them.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "link": "https://github.com/Master3307/BHL-Pause-Menu",
-      "download": "https://github.com/Master3307/BHL-Pause-Menu/releases/download/v1.0.0/BHLPauseMenu.dll",
-      "sha256": "dee1ad6553571513584c94cb40666cf9f54a01a23894e45000e0bf0978860870",
+      "download": "https://github.com/Master3307/BHL-Pause-Menu/releases/download/v1.1.0/BHLPauseMenu.dll",
+      "sha256": "559445c897425b4710b36457783c3a2cb7faefea643f90fe577b123d494e2196",
       "icon": "icons/BHL-Pause-Menu.png",
       "picture": "pictures/BHL-Pause-Menu.jpg",
       "needs": [
@@ -195,12 +195,30 @@
       "name": "Save Editor",
       "author": "MrKoby07",
       "description": "Changes what a character has done and can do: quests, places, skills, attributes, treasures and people. Keeps a copy of the save before every change.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "link": "https://github.com/Master3307/BHL-Save-Editor",
-      "download": "https://github.com/Master3307/BHL-Save-Editor/releases/download/v1.0.0/BHLSaveEditor.dll",
-      "sha256": "554c55cd0a369225c21718b77fc6d39414a6b0a78bd6fefb3d0c595fa2ef8f06",
+      "download": "https://github.com/Master3307/BHL-Save-Editor/releases/download/v1.1.0/BHLSaveEditor.dll",
+      "sha256": "0efad947630b201ca15343ed98d6f341ca582c46be2b5c94758fd86cd0cdd9e5",
       "icon": "icons/BHL-Save-Editor.png",
       "picture": "pictures/BHL-Save-Editor.jpg",
+      "needs": [
+        {
+          "guid": "de.mrkoby07.bhl.library",
+          "name": "Library"
+        }
+      ]
+    },
+    {
+      "guid": "de.mrkoby07.bhl.savesharing",
+      "name": "Save Sharing",
+      "author": "MrKoby07",
+      "description": "Saves characters as files or as text you can send to friends, and adds theirs to your own. It never replaces a character of yours.",
+      "version": "1.0.0",
+      "link": "https://github.com/Master3307/BHL-Save-Sharing",
+      "download": "https://github.com/Master3307/BHL-Save-Sharing/releases/download/v1.0.0/BHLSaveSharing.dll",
+      "sha256": "4e78ac4264257dbdfb298b41711771df0aacc85252527dcbf493750c2e4c0139",
+      "icon": "icons/BHL-Save-Sharing.png",
+      "picture": "pictures/BHL-Save-Sharing.jpg",
       "needs": [
         {
           "guid": "de.mrkoby07.bhl.library",
