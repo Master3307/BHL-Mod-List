@@ -4,8 +4,9 @@
 Asks GitHub for the newest release of every mod in mods.json, takes over its details and icon, and writes the table in README.md.
 Players' mod managers install exactly the files whose fingerprints end up in mods.json. So look at a new version
 before you commit it. That is also why this doesn't run by itself.
+Needs GitHub's own tool "gh", signed in: without an account, GitHub answers only 60 questions an hour.
 """
-import json, re, sys, urllib.request
+import json, re, subprocess, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -20,7 +21,7 @@ def load(link):
 def newest(link):
     """One entry for the list, from the mod's newest release."""
     project = re.fullmatch(r"https://github\.com/([\w-]+/[\w.-]+?)/?", link)[1]
-    release = json.loads(load(f"https://api.github.com/repos/{project}/releases/latest"))
+    release = json.loads(subprocess.check_output(["gh", "api", f"repos/{project}/releases/latest"]))
     files = [a for a in release["assets"] if a["name"].endswith(".dll")]
     if len(files) != 1 or not (files[0].get("digest") or "").startswith("sha256:"):
         raise SystemExit(f"{project}: the release needs exactly one .dll, with a fingerprint")

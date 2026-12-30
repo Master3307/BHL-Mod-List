@@ -124,10 +124,10 @@
       "name": "Library",
       "author": "MrKoby07",
       "description": "The shared engine for mods. They add and change things through it, so they don't get in each other's way. It does nothing by itself.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "link": "https://github.com/Master3307/BHL-Library",
-      "download": "https://github.com/Master3307/BHL-Library/releases/download/v0.1.0/BHLLibrary.dll",
-      "sha256": "da1347480d7626481cbaba4dd9ba823927678890242c2dab9dcae07a36716fcc",
+      "download": "https://github.com/Master3307/BHL-Library/releases/download/v0.2.0/BHLLibrary.dll",
+      "sha256": "28806bdc1e501c0f695c1d961d092a90fdebb687f1b51bc2f0da7f7bdbf8aa7b",
       "icon": "icons/BHL-Library.png"
     },
     {
@@ -135,10 +135,10 @@
       "name": "Mod Manager",
       "author": "MrKoby07",
       "description": "Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "link": "https://github.com/Master3307/BHL-Mod-Manager",
-      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v0.1.0/BHLModManager.dll",
-      "sha256": "454744e95e72ca9dea8d72aac9a7af4574d7883173f460ff840349cfdce8f2c6",
+      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v0.2.0/BHLModManager.dll",
+      "sha256": "5912a86ccc8da62f1e75e7e344ecf4baa95ea0896c7fd20f9e54438fe65d22f2",
       "icon": "icons/BHL-Mod-Manager.png",
       "picture": "pictures/BHL-Mod-Manager.jpg"
     },
@@ -161,6 +161,24 @@
       ]
     },
     {
+      "guid": "de.mrkoby07.bhl.pausemenu",
+      "name": "Pause Menu",
+      "author": "MrKoby07",
+      "description": "Adds the game's options and your mod settings to the pause menu, so you don't have to go back to the map for them.",
+      "version": "0.1.0",
+      "link": "https://github.com/Master3307/BHL-Pause-Menu",
+      "download": "https://github.com/Master3307/BHL-Pause-Menu/releases/download/v0.1.0/BHLPauseMenu.dll",
+      "sha256": "f5717861100e253e95be31ae333874467bc9f903b9dcbdacc1334ee3f50f810e",
+      "icon": "icons/BHL-Pause-Menu.png",
+      "picture": "pictures/BHL-Pause-Menu.jpg",
+      "needs": [
+        {
+          "guid": "de.mrkoby07.bhl.library",
+          "name": "Library"
+        }
+      ]
+    },
+    {
       "guid": "de.mrkoby07.bhl.questplaces",
       "name": "Quest Places",
       "author": "MrKoby07",
@@ -171,6 +189,24 @@
       "sha256": "0bf2aa4dad2be524e22a1c50b7906359389a964daf51b8936f74a49d43059c69",
       "icon": "icons/BHL-Quest-Places.png",
       "picture": "pictures/BHL-Quest-Places.jpg"
+    },
+    {
+      "guid": "de.mrkoby07.bhl.saveeditor",
+      "name": "Save Editor",
+      "author": "MrKoby07",
+      "description": "Changes what a character has done and can do: quests, places, skills, attributes, treasures and people. Keeps a copy of the save before every change.",
+      "version": "0.1.0",
+      "link": "https://github.com/Master3307/BHL-Save-Editor",
+      "download": "https://github.com/Master3307/BHL-Save-Editor/releases/download/v0.1.0/BHLSaveEditor.dll",
+      "sha256": "a839f4b3d149700d1805b0840b590d2abbb0af231ac39a03e55b975f7fbc936a",
+      "icon": "icons/BHL-Save-Editor.png",
+      "picture": "pictures/BHL-Save-Editor.jpg",
+      "needs": [
+        {
+          "guid": "de.mrkoby07.bhl.library",
+          "name": "Library"
+        }
+      ]
     },
     {
       "guid": "de.mrkoby07.bhl.scrolling",
