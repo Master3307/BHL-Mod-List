@@ -1,0 +1,36 @@
+name: Add a mod
+description: Get a mod onto the list.
+title: "[Mod]: "
+labels:
+  - enhancement
+assignees:
+  - Master3307
+
+body:
+  - type: input
+    id: link
+    attributes:
+      label: GitHub page of the mod
+      placeholder: https://github.com/you/lucky-coin
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Before you send it
+      options:
+        - label: The source code is public, and a release has the .dll attached.
+          required: true
+        - label: mod.json and icon.png are in the main folder of the repo.
+          required: true
+        - label: It contains no files or code from the game, and nothing from other people without asking.
+          required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? (optional)
+      description: A wide screenshot (16:9) is shown in the mod manager.
+    validations:
+      required: false

@@ -1,0 +1,54 @@
+<h1 align="center">BHL Mod List</h1>
+
+<p align="center">Every mod for <a href="https://store.steampowered.com/app/1122490">Battleheart Legacy</a> we know of, in one place.</p>
+
+<p align="center">
+  <img src="screenshots/browser.png" alt="The same list inside the game, in the mod manager" width="600">
+</p>
+
+<h2>🧩・Mods</h2>
+
+<!-- mods -->
+
+| | Mod | What it does | |
+| :---: | :--- | :--- | :--- |
+| <img src="icons/BHL-Armor-Colors.png" alt="" width="64"> | **[Armor Colors](https://github.com/Master3307/BHL-Armor-Colors#readme)**<br>0.1.0 by MrKoby07 | Dye the armor you wear. Two arrows beside your character in the inventory change the color. *Needs Library.* | [README](https://github.com/Master3307/BHL-Armor-Colors#readme)<br>[Download](https://github.com/Master3307/BHL-Armor-Colors/releases/download/v0.1.0/BHLArmorColors.dll) |
+| <img src="icons/BHL-Cheat-Menu.png" alt="" width="64"> | **[Cheat Menu](https://github.com/Master3307/BHL-Cheat-Menu#readme)**<br>0.1.0 by MrKoby07 | Gold, levels, skills and switches such as endless potions, in one window. Everything is off until you switch it on. *Needs Library.* | [README](https://github.com/Master3307/BHL-Cheat-Menu#readme)<br>[Download](https://github.com/Master3307/BHL-Cheat-Menu/releases/download/v0.1.0/BHLCheatMenu.dll) |
+| <img src="icons/BHL-Creative-World.png" alt="" width="64"> | **[Creative World](https://github.com/Master3307/BHL-Creative-World#readme)**<br>0.1.0 by MrKoby07 | An empty meadow to try things out, on the map under Eston. Dying there costs no gold. *Needs Library.* | [README](https://github.com/Master3307/BHL-Creative-World#readme)<br>[Download](https://github.com/Master3307/BHL-Creative-World/releases/download/v0.1.0/BHLCreativeWorld.dll) |
+| <img src="icons/BHL-Drops-And-Shops.png" alt="" width="64"> | **[Drops and Shops](https://github.com/Master3307/BHL-Drops-And-Shops#readme)**<br>0.1.0 by MrKoby07 | Shops sell every item, with the legendary ones, and enemies drop equipment more often. How much is up to you. | [README](https://github.com/Master3307/BHL-Drops-And-Shops#readme)<br>[Download](https://github.com/Master3307/BHL-Drops-And-Shops/releases/download/v0.1.0/BHLDropsAndShops.dll) |
+| <img src="icons/BHL-Enemy-Spawner.png" alt="" width="64"> | **[Enemy Spawner](https://github.com/Master3307/BHL-Enemy-Spawner#readme)**<br>0.1.0 by MrKoby07 | Puts any enemy or boss next to you. Townspeople are safe from them, unless the game's Crazy Mode is on. *Needs Library.* | [README](https://github.com/Master3307/BHL-Enemy-Spawner#readme)<br>[Download](https://github.com/Master3307/BHL-Enemy-Spawner/releases/download/v0.1.0/BHLEnemySpawner.dll) |
+| <img src="icons/BHL-Hair-Colors.png" alt="" width="64"> | **[Hair Colors](https://github.com/Master3307/BHL-Hair-Colors#readme)**<br>0.1.0 by MrKoby07 | More hairstyles, beards and hair colors for your character, in the game's own customizer. *Needs Library.* | [README](https://github.com/Master3307/BHL-Hair-Colors#readme)<br>[Download](https://github.com/Master3307/BHL-Hair-Colors/releases/download/v0.1.0/BHLHairColors.dll) |
+| <img src="icons/BHL-Item-Spawner.png" alt="" width="64"> | **[Item Spawner](https://github.com/Master3307/BHL-Item-Spawner#readme)**<br>0.1.0 by MrKoby07 | A grid with every item in the game. Click one and it is in your inventory. *Needs Library.* | [README](https://github.com/Master3307/BHL-Item-Spawner#readme)<br>[Download](https://github.com/Master3307/BHL-Item-Spawner/releases/download/v0.1.0/BHLItemSpawner.dll) |
+| <img src="icons/BHL-Library.png" alt="" width="64"> | **[Library](https://github.com/Master3307/BHL-Library#readme)**<br>0.1.0 by MrKoby07 | The shared engine for mods. They add and change things through it, so they don't get in each other's way. It does nothing by itself. | [README](https://github.com/Master3307/BHL-Library#readme)<br>[Download](https://github.com/Master3307/BHL-Library/releases/download/v0.1.0/BHLLibrary.dll) |
+| <img src="icons/BHL-Mod-Manager.png" alt="" width="64"> | **[Mod Manager](https://github.com/Master3307/BHL-Mod-Manager#readme)**<br>0.1.0 by MrKoby07 | Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace. | [README](https://github.com/Master3307/BHL-Mod-Manager#readme)<br>[Download](https://github.com/Master3307/BHL-Mod-Manager/releases/download/v0.1.0/BHLModManager.dll) |
+| <img src="icons/BHL-NPC-Outfits.png" alt="" width="64"> | **[NPC Outfits](https://github.com/Master3307/BHL-NPC-Outfits#readme)**<br>0.2.0 by MrKoby07 | Wear what the people of the game wear: the blacksmith's apron, the king's crown, a queen's gown and 12 more outfits. Shops with armor sell them. *Needs Library.* | [README](https://github.com/Master3307/BHL-NPC-Outfits#readme)<br>[Download](https://github.com/Master3307/BHL-NPC-Outfits/releases/download/v0.2.0/BHLOutfits.dll) |
+| <img src="icons/BHL-Quest-Places.png" alt="" width="64"> | **[Quest Places](https://github.com/Master3307/BHL-Quest-Places#readme)**<br>0.1.0 by MrKoby07 | Places that vanish after their quest stay on the map, to play them again. Your progress stays as it is. | [README](https://github.com/Master3307/BHL-Quest-Places#readme)<br>[Download](https://github.com/Master3307/BHL-Quest-Places/releases/download/v0.1.0/BHLQuestPlaces.dll) |
+| <img src="icons/BHL-Scrolling.png" alt="" width="64"> | **[Scrolling](https://github.com/Master3307/BHL-Scrolling#readme)**<br>0.1.0 by MrKoby07 | Scroll through your inventory, attributes and characters with the mouse wheel or a scroll bar. | [README](https://github.com/Master3307/BHL-Scrolling#readme)<br>[Download](https://github.com/Master3307/BHL-Scrolling/releases/download/v0.1.0/BHLScrolling.dll) |
+| <img src="icons/BHL-Small-Talk.png" alt="" width="64"> | **[Small Talk](https://github.com/Master3307/BHL-Small-Talk#readme)**<br>0.1.0 by MrKoby07 | People notice what you wear, and tell you what they think of it. *Needs Library.* | [README](https://github.com/Master3307/BHL-Small-Talk#readme)<br>[Download](https://github.com/Master3307/BHL-Small-Talk/releases/download/v0.1.0/BHLSmallTalk.dll) |
+
+<!-- /mods -->
+
+<h2>📦・Install</h2>
+
+**All at once:** `Battleheart-Legacy-Mods.zip` from [the mod manager's releases](https://github.com/Master3307/BHL-Mod-Manager/releases) has an installer for Windows, Linux and Steam Deck.
+
+**One by one:** with [BHL Mod Manager](https://github.com/Master3307/BHL-Mod-Manager) in the game, click the puzzle piece on the map and choose **Get mods**. It shows this list, always as it is here, and installs what a mod needs along with it.
+
+**By hand:** each mod's README says how.
+
+<h2>➕・Add your mod</h2>
+
+Made one? [Tell us about it](https://github.com/Master3307/BHL-Mod-List/issues/new?template=02-add-a-mod.yml). The [modding guide](https://github.com/Master3307/BHL-Modding-Guide) shows how to make and publish one.
+
+Before a mod or a new version goes on the list, its code is read and tried out. The list keeps the fingerprint of exactly that file, and the mod manager installs no other. This finds a lot and not everything, so still only use mods from people you trust.
+
+<details>
+<summary>For whoever looks after the list</summary>
+
+`python3 update.py` asks GitHub for new versions and rewrites `mods.json` and the table above. `python3 update.py https://github.com/you/lucky-coin` adds a mod. A picture for the mod manager goes into `pictures`, named like the repo, as a 640 × 360 `.jpg`. Check what changed, then commit.
+
+</details>
+
+<h2>❕・Credits</h2>
+
+Battleheart Legacy is made by Mika Mobile. These are fan mods, not made or supported by them. The list is vibecoded with [Claude AI](https://claude.com/claude-code) and released under the [MIT License](LICENSE). Every mod has its own license.
