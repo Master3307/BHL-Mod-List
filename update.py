@@ -33,6 +33,8 @@ def newest(link):
     entry = {"name": about["name"], "author": about["author"], "description": about["description"],
              "version": release["tag_name"].lstrip("v"), "link": f"https://github.com/{project}",
              "download": files[0]["browser_download_url"], "sha256": files[0]["digest"][7:], "icon": f"icons/{name}.png"}
+    if about.get("game"):
+        entry["game"] = about["game"]
     if (HERE / "pictures" / f"{name}.jpg").exists():
         entry["picture"] = f"pictures/{name}.jpg"
     if about.get("needs"):
@@ -55,6 +57,9 @@ def main():
         entries = list(pool.map(newest, [w["link"] for w in wanted]))
     for before, entry in zip(wanted, entries):
         entry = {"guid": before.get("guid") or guid(entry), **entry}
+        # Written here by hand, after the same version of the mod was tested again with a newer game.
+        if before.get("game") and entry["sha256"] == before.get("sha256"):
+            entry["game"] = before["game"]
         if entry.get("sha256") != before.get("sha256"):
             print(f"{entry['name']}: {before.get('version', 'new')} -> {entry['version']}, look at it before you commit: {entry['link']}")
         mods.append(entry)

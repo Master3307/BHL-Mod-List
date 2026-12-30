@@ -16,7 +16,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.cheatmenu",
@@ -34,7 +35,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.creativeworld",
@@ -52,7 +54,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.dropsandshops",
@@ -63,7 +66,8 @@
       "link": "https://github.com/Master3307/BHL-Drops-And-Shops",
       "download": "https://github.com/Master3307/BHL-Drops-And-Shops/releases/download/v1.0.0/BHLDropsAndShops.dll",
       "sha256": "330c31946f7889711be4bfc91fca3d456103e59f7ead1fcfaaaca2e5b092da3a",
-      "icon": "icons/BHL-Drops-And-Shops.png"
+      "icon": "icons/BHL-Drops-And-Shops.png",
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.enemyspawner",
@@ -81,7 +85,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.haircolors",
@@ -99,7 +104,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.itemspawner",
@@ -117,7 +123,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.library",
@@ -128,18 +135,20 @@
       "link": "https://github.com/Master3307/BHL-Library",
       "download": "https://github.com/Master3307/BHL-Library/releases/download/v1.1.1/BHLLibrary.dll",
       "sha256": "b4f4720bc7ae2a21cc6674c8fea0fed7a1cea0d8939ad8ee1a5897ab111db8dd",
-      "icon": "icons/BHL-Library.png"
+      "icon": "icons/BHL-Library.png",
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.modmanager",
       "name": "Mod Manager",
       "author": "MrKoby07",
       "description": "Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace.",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "link": "https://github.com/Master3307/BHL-Mod-Manager",
-      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.4.1/BHLModManager.dll",
-      "sha256": "2cfeb83e4bc31ff9de30a84845eab135f56c090d9db56c0b1dedcffd5d62df9d",
+      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.5.0/BHLModManager.dll",
+      "sha256": "3975d9ba3e85cc239e576f4642820ee0d8fc2e7311951e20aae0f69e444ac893",
       "icon": "icons/BHL-Mod-Manager.png",
+      "game": "1.5.3",
       "picture": "pictures/BHL-Mod-Manager.jpg"
     },
     {
@@ -158,7 +167,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.pausemenu",
@@ -176,7 +186,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.questplaces",
@@ -188,7 +199,8 @@
       "download": "https://github.com/Master3307/BHL-Quest-Places/releases/download/v1.0.1/BHLQuestPlaces.dll",
       "sha256": "77464dd9df5a024b873e8719c38a87afa732bf8d50a9f20685839a7b7a30d06c",
       "icon": "icons/BHL-Quest-Places.png",
-      "picture": "pictures/BHL-Quest-Places.jpg"
+      "picture": "pictures/BHL-Quest-Places.jpg",
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.saveeditor",
@@ -206,7 +218,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.savesharing",
@@ -224,7 +237,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.scrolling",
@@ -236,7 +250,8 @@
       "download": "https://github.com/Master3307/BHL-Scrolling/releases/download/v1.0.0/BHLScrolling.dll",
       "sha256": "7512e37e3de8a67f2b99e2a300e5395f6f6a1a401b8ec6991cc323bc2d0d18bf",
       "icon": "icons/BHL-Scrolling.png",
-      "picture": "pictures/BHL-Scrolling.jpg"
+      "picture": "pictures/BHL-Scrolling.jpg",
+      "game": "1.5.3"
     },
     {
       "guid": "de.mrkoby07.bhl.smalltalk",
@@ -254,7 +269,8 @@
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ]
+      ],
+      "game": "1.5.3"
     }
   ]
 }
