@@ -5,19 +5,19 @@
       "name": "Armor Colors",
       "author": "MrKoby07",
       "description": "Dye the armor you wear. Two arrows beside your character in the inventory change the color.",
-      "version": "1.0.6",
+      "version": "1.1.0",
       "link": "https://github.com/Master3307/BHL-Armor-Colors",
-      "download": "https://github.com/Master3307/BHL-Armor-Colors/releases/download/v1.0.6/BHLArmorColors.dll",
-      "sha256": "73c4e07ee64ba85e90c757cb2eb4c70e6d7faa7368541a615bad7574b6c9b895",
+      "download": "https://github.com/Master3307/BHL-Armor-Colors/releases/download/v1.1.0/BHLArmorColors.dll",
+      "sha256": "2f7d4e004cfabbc031071686e9f4932ccadc5c779fc91adb29575b619e777ce5",
       "icon": "icons/BHL-Armor-Colors.png",
+      "game": "1.5.3",
       "picture": "pictures/BHL-Armor-Colors.jpg",
       "needs": [
         {
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ],
-      "game": "1.5.3"
+      ]
     },
     {
       "guid": "de.mrkoby07.bhl.cheatmenu",
@@ -207,19 +207,19 @@
       "name": "Save Editor",
       "author": "MrKoby07",
       "description": "Changes what a character has done and can do: quests, places, skills, attributes, crit, speed, treasures and people. Keeps a copy of the save before every change.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "link": "https://github.com/Master3307/BHL-Save-Editor",
-      "download": "https://github.com/Master3307/BHL-Save-Editor/releases/download/v1.2.1/BHLSaveEditor.dll",
-      "sha256": "37883759b0ede830aa50946ae08ef5e7a919b393f0321ebe9f4cb0e92a1c0836",
+      "download": "https://github.com/Master3307/BHL-Save-Editor/releases/download/v1.3.0/BHLSaveEditor.dll",
+      "sha256": "36b193043fa143e2677eac2ec9500a3938d6513543ea050db441887a7c72c7d5",
       "icon": "icons/BHL-Save-Editor.png",
+      "game": "1.5.3",
       "picture": "pictures/BHL-Save-Editor.jpg",
       "needs": [
         {
           "guid": "de.mrkoby07.bhl.library",
           "name": "Library"
         }
-      ],
-      "game": "1.5.3"
+      ]
     },
     {
       "guid": "de.mrkoby07.bhl.savesharing",
