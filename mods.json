@@ -93,10 +93,10 @@
       "name": "Hair Colors",
       "author": "MrKoby07",
       "description": "More hairstyles, beards and hair colors for your character, in the game's own customizer.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "link": "https://github.com/Master3307/BHL-Hair-Colors",
-      "download": "https://github.com/Master3307/BHL-Hair-Colors/releases/download/v1.0.1/BHLHairColors.dll",
-      "sha256": "8271ae887b546fff3c14e5ecc3e3b828e7b7d3548775b44d8401133e919136ae",
+      "download": "https://github.com/Master3307/BHL-Hair-Colors/releases/download/v1.0.2/BHLHairColors.dll",
+      "sha256": "6362a3ca79f3ad675f5106bf3e9fb292ecc75f934e1f10a0191e78ed1faca72e",
       "icon": "icons/BHL-Hair-Colors.png",
       "picture": "pictures/BHL-Hair-Colors.jpg",
       "needs": [
