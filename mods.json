@@ -29,7 +29,8 @@
       "download": "https://github.com/Master3307/BHL-Bug-Fixes/releases/download/v1.0.0/BHLBugFixes.dll",
       "sha256": "b34bc295db2662594e73844ce98973c2a08135f7be18d4ef4e882dcf607627ab",
       "icon": "icons/BHL-Bug-Fixes.png",
-      "game": "1.5.3"
+      "game": "1.5.3",
+      "picture": "pictures/BHL-Bug-Fixes.jpg"
     },
     {
       "guid": "de.mrkoby07.bhl.cheatmenu",
@@ -155,10 +156,10 @@
       "name": "Mod Manager",
       "author": "MrKoby07",
       "description": "Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace.",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "link": "https://github.com/Master3307/BHL-Mod-Manager",
-      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.6.2/BHLModManager.dll",
-      "sha256": "087b06c1367d0b4720d4f68b5ac4629641366f1f0840439787244e9e79753e01",
+      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.7.0/BHLModManager.dll",
+      "sha256": "1ff234adce5112852e2d6e85b39766b0aba00b1d9fd59de1d6c906df88cd01b1",
       "icon": "icons/BHL-Mod-Manager.png",
       "game": "1.5.3",
       "picture": "pictures/BHL-Mod-Manager.jpg"
