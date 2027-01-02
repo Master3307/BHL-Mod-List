@@ -165,6 +165,23 @@
       "picture": "pictures/BHL-Mod-Manager.jpg"
     },
     {
+      "guid": "de.mrkoby07.bhl.moddingtools",
+      "name": "Modding Tools",
+      "author": "MrKoby07",
+      "description": "For people who make mods: look inside the running game, change values, and read the modding guide offline.",
+      "version": "0.1.0",
+      "link": "https://github.com/Master3307/BHL-Modding-Tools",
+      "download": "https://github.com/Master3307/BHL-Modding-Tools/releases/download/v0.1.0/BHLModdingTools.dll",
+      "sha256": "df9d473d96bd2c304e0a0a42165ea00415e6d97c66da64438b2dcac12a74f1ad",
+      "icon": "icons/BHL-Modding-Tools.png",
+      "needs": [
+        {
+          "guid": "de.mrkoby07.bhl.library",
+          "name": "Library"
+        }
+      ]
+    },
+    {
       "guid": "de.mrkoby07.bhl.outfits",
       "name": "NPC Outfits",
       "author": "MrKoby07",
