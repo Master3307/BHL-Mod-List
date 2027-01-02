@@ -143,10 +143,10 @@
       "name": "Mod Manager",
       "author": "MrKoby07",
       "description": "Shows all your mods inside the game: what they do, their settings, new versions and new mods. Turns them on and off, and removes them without a trace.",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "link": "https://github.com/Master3307/BHL-Mod-Manager",
-      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.6.0/BHLModManager.dll",
-      "sha256": "8a27442f048def24bb52f91c95d5ab94d6448ace8e04389964c756c24199e666",
+      "download": "https://github.com/Master3307/BHL-Mod-Manager/releases/download/v1.6.1/BHLModManager.dll",
+      "sha256": "564d81d33e81369d9a3814a5234595e95ac1f9449b75a0f400693ae5b3cacc8d",
       "icon": "icons/BHL-Mod-Manager.png",
       "game": "1.5.3",
       "picture": "pictures/BHL-Mod-Manager.jpg"
